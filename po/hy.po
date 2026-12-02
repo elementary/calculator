@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-19 16:42+0000\n"
-"PO-Revision-Date: 2026-11-24 03:18+0000\n"
+"PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/calculator/"
 "calculator/hy/>\n"
@@ -207,7 +207,7 @@ msgstr "Փակագծերը չեն համապատասխանում։"
 #: src/Core/Scanner.vala:169
 #, c-format
 msgid "'%s' is unknown."
-msgstr "'%s' անհայտ է"
+msgstr "'%s' անհայտ է։"
 
 #~ msgid "translator-credits"
 #~ msgstr ""
