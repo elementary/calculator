@@ -17,6 +17,9 @@ Depends: flatpak, ${misc:Depends}, ${shlibs:Depends}
 Breaks: pantheon-calculator
 Replaces: pantheon-calculator
 Description: Calculate in an elementary way.
+ A simple calculator for everyday use. It supports basic
+ and some scientific calculations including trigonometry
+ functions, sin, cos, and tan.
 
 Package: pantheon-calculator
 Architecture: any
