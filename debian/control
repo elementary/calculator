@@ -2,7 +2,7 @@ Source: io.elementary.calculator
 Section: x11
 Priority: extra
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 12),
                gettext,
                libgranite-7-dev,
                libgtk-4-dev,
