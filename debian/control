@@ -14,8 +14,8 @@ Homepage: https://github.com/elementary/calculator
 Package: io.elementary.calculator
 Architecture: any
 Depends: flatpak, ${misc:Depends}, ${shlibs:Depends}
-Breaks: pantheon-calculator
-Replaces: pantheon-calculator
+Breaks: pantheon-calculator (<< 1.6.0~)
+Replaces: pantheon-calculator (<< 1.6.0~)
 Description: Calculate in an elementary way.
  A simple calculator for everyday use. It supports basic
  and some scientific calculations including trigonometry
