@@ -26,7 +26,7 @@ io.elementary.calculator (2.0.1) bionic; urgency=medium
   * Redesign app icon (#232)
   * Update Gettext Action
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 08 Dec 2022 00:16:55 +0000
+ -- elementary <builds@elementary.io>  Thu, 08 Dec 2022 00:16:55 +0000
 
 io.elementary.calculator (2.0.0) bionic; urgency=medium
 
@@ -37,7 +37,7 @@ io.elementary.calculator (2.0.0) bionic; urgency=medium
   * MainWindow: connect to insert_text instead of key_press (#227)
   * Use GLib.Action for buttons (#224)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 10 May 2022 20:13:56 +0000
+ -- elementary <builds@elementary.io>  Tue, 10 May 2022 20:13:56 +0000
 
 io.elementary.calculator (1.7.2) bionic; urgency=medium
 
@@ -48,7 +48,7 @@ io.elementary.calculator (1.7.2) bionic; urgency=medium
   * Meson: remove positional arguments from i18n.merge_file (#214)
   * Flatpak: Remove accountsservice hole (#212)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 13 Dec 2021 22:36:45 +0000
+ -- elementary <builds@elementary.io>  Mon, 13 Dec 2021 22:36:45 +0000
 
 io.elementary.calculator (1.7.1) bionic; urgency=medium
 
@@ -62,7 +62,7 @@ io.elementary.calculator (1.7.1) bionic; urgency=medium
   * MainWindow: Focus the entry by default (#197)
   * extended-shown unbound from button_extended.active (#192)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 26 Oct 2021 16:31:07 +0000
+ -- elementary <builds@elementary.io>  Tue, 26 Oct 2021 16:31:07 +0000
 
 io.elementary.calculator (1.6.0) bionic; urgency=medium
 
@@ -88,7 +88,7 @@ io.elementary.calculator (1.6.0) bionic; urgency=medium
   * Use add () for normal button without image-button class (#128)
   * Specify gettext domain in AppData (#124)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 23 Dec 2020 20:17:34 +0000
+ -- elementary <builds@elementary.io>  Wed, 23 Dec 2020 20:17:34 +0000
 
 io.elementary.calculator (1.5.5) bionic; urgency=medium
 
